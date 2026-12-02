@@ -453,4 +453,5 @@ Zcash:
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
+* [Tahsin](https://tahsin-pqc.github.io/tahsin/) - Browser-based PQC readiness tool: scores crypto scanner output (CycloneDX CBOM, openssl, testssl), sets P0-P3 priorities and maps Gulf and Egypt regulation with a verification status per item.
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
