@@ -406,6 +406,11 @@ NEAR:
 
 * [Preparing NEAR for the Quantum Computing Era](https://www.near.org/blog/making-near-protocol-post-quantum-safe) - "The Near One team (...) decided to start with FIPS-204 (**ML-DSA**, prev. Dilithium)"
 
+Newsatoshi:
+
+* [Newsatoshi Whitepaper v2.2 — Private, Post-Quantum Electronic Cash](https://newsatoshi.org/newsatoshi-v2.2.pdf) - Shielded L1 built exclusively on NIST FIPS 180-4 **SHA-256/SHA-384** Winterfell STARKs and FIPS 205 **SLH-DSA** signatures (zero elliptic curves in consensus; FIPS 203 **ML-KEM-768** P2P transport).
+* [RFC-0021 Formal Verification in Lean 4](https://github.com/theguysaccount/newsatoshi-rfc0021) - 9,349-line zero-sorry stock Lean 4.36.0 AIR-to-witness equivalence proof for the SHA-2/384 spend circuit.
+
 Polkadot:
 
 * [Post Quantum Cryptography Roadmap for Polkadot and
