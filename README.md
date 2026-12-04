@@ -448,6 +448,7 @@ Zcash:
 * [[PQ]probe](https://pqprobe.com/app)
 * [Awesome PQC Resources](https://github.com/bro256/Awesome-PQC-Resources)
 * [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software)
+* [pqc-audit](https://github.com/privatebyte-com/pqc-audit) - Single-file, zero-dependency read-only Bash CLI to audit OpenSSH ML-KEM (`mlkem768x25519-sha256`), TLS 1.3 (`X25519MLKEM768`), and WireGuard 256-bit PresharedKey / Rosenpass HNDL exposure locally or remotely (MIT)
 * [PQC Crypto Registry](https://registry.projecteleven.com/) - By Project Eleven
 * [PQCrypto Usage & Deployment](https://ianix.com/pqcrypto/pqcrypto-deployment.html)
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
