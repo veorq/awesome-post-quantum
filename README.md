@@ -453,4 +453,5 @@ Zcash:
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
+* [QuanReady quantum-safe index](https://quanready.com/quantum-safe-index) - Monthly TLS 1.3 probes for hybrid ML-KEM and legacy TLS across 50 website builders, web hosts and CDNs, with dated per-platform results
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
