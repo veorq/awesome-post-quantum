@@ -454,3 +454,4 @@ Zcash:
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
+* [y2q](https://github.com/beydemirfurkan/y2q) - Inventory of quantum-vulnerable cryptography in TLS and SSH endpoints, keys, server configs, code and dependencies, with a [weekly measurement](https://beydemirfurkan.github.io/y2q/) of the top domains by country
