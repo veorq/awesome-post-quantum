@@ -390,6 +390,10 @@ Bitcoin:
 * [Lattice-based Signature Schemes for Bitcoin](https://eprint.iacr.org/2026/1628)
 * [OP_CHECKSHRINCS: A Hash-Based Signature Opcode for Post-Quantum Bitcoin](https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin/)
 
+Blackcoin-Dev (Quantum Quasar V4):
+
+* [ML-DSA spending paths, migration, and participation rules](https://github.com/Blackcoin-Dev/Blackcoin/blob/a87f7bf139c5e6d7b35d85ada45f94c6b5b0d338/doc/whitepaper-quantum-quasar.md) - Protocol specification for the Blackcoin-Dev implementation, including the staged migration of legacy outputs.
+
 Circle/Arc:
 
 * [Circle’s Post-Quantum Security
