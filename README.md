@@ -390,6 +390,11 @@ Bitcoin:
 * [Lattice-based Signature Schemes for Bitcoin](https://eprint.iacr.org/2026/1628)
 * [OP_CHECKSHRINCS: A Hash-Based Signature Opcode for Post-Quantum Bitcoin](https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin/)
 
+Blockle:
+
+* [Blockle Consensus Specification](https://github.com/Blocklechain/blockle/blob/main/chain/SPEC.md) - ML-DSA-44 (FIPS 204) transaction signatures with domain-separation context `"BlklTxV1"`, ML-KEM-768 encrypted note delivery, Rescue-Prime note commitments and STARK shielded transfers. Addresses are `blake2b_256("BlklAddr", mldsa_pubkey)`, so there is no elliptic curve anywhere in consensus.
+* [Why there is no BIP-32 derivation](https://github.com/Blocklechain/blockle/blob/main/chain/crates/core/src/keys.rs) - BIP-32 depends on `pubkey(a + b) == pubkey(a) + pubkey(b)`; lattice keys are not points on a group, so there is no public-derivation analogue, no xpub and no watch-only mode. Derivation instead produces the FIPS 204 keygen seed, making every index hardened by construction.
+
 Circle/Arc:
 
 * [Circle’s Post-Quantum Security
