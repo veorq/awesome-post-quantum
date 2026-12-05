@@ -454,3 +454,4 @@ Zcash:
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
+* [Tahsin](https://tahsin-pqc.github.io/tahsin/) - Browser-only post-quantum readiness planner in Arabic and English, with a P0-P3 migration plan and Gulf/Egypt regulation references.
