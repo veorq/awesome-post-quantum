@@ -352,6 +352,7 @@ Rust:
 * [RustCrypto/KEMs](https://github.com/RustCrypto/KEMs) - ML-KEM, FrodoKem
 * [RustCrypto/signatures](https://github.com/RustCrypto/signatures) - ML-DSA, SLH-DSA, LMS
 * [orion-rs/orion](https://github.com/orion-rs/orion) - ML-KEM, ML-DSA
+* [qstate](https://github.com/Mattbusel/qstate) - ML-DSA + SLH-DSA hybrid signatures with t-of-n evolving keys (experimental, not audited)
 
 Zig:
 
