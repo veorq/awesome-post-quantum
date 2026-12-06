@@ -454,3 +454,4 @@ Zcash:
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
+* [ValkNet](https://github.com/ekzege-tech/valknet) - Open-source messenger and stealth payments on Solana devnet, with hybrid X25519 + ML-KEM-768 (FIPS 203) in the browser
