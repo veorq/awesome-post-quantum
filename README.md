@@ -352,6 +352,7 @@ Rust:
 * [RustCrypto/KEMs](https://github.com/RustCrypto/KEMs) - ML-KEM, FrodoKem
 * [RustCrypto/signatures](https://github.com/RustCrypto/signatures) - ML-DSA, SLH-DSA, LMS
 * [orion-rs/orion](https://github.com/orion-rs/orion) - ML-KEM, ML-DSA
+* [Quantova/Q-Crypto](https://github.com/Quantova/Q-Crypto) - ML-DSA, ML-KEM and SLH-DSA from scratch, tested against NIST vectors
 
 Zig:
 
@@ -414,6 +415,7 @@ Polkadot:
 
 Quantova:
 
+* [Quantova Specifications](https://github.com/Quantova/Quantova-Specs) - "a post quantum Layer 1 built on NIST schemes alone with no classical escape hatch."
 * [Quantova post quantum architecture and benchmark report](https://github.com/quantova-inc/quantova-post-quantum) - "A Layer 1 that is post quantum at every layer, with ML-KEM (FIPS 203) for network key exchange, ML-DSA (FIPS 204) for consensus and account signatures, and SLH-DSA (FIPS 205) as a hash based hedge, and no elliptic curve cryptography in the protocol."
 
 Ripple:
