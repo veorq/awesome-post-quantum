@@ -311,6 +311,7 @@ Tencent:
 
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
+* [KPF-432 PQC Shield](https://github.com/OMNISAVALON/kpf432-pqc-shield) - Zero-dependency Python CLI & MCP auditor for PQC algorithm diversity, CycloneDX 1.6 CBOM, SARIF 2.1.0, TLS/SSH/WireGuard perimeter checks, and live TLS probing
 
 
 ### General-purpose libraries with PQC support
