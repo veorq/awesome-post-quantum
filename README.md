@@ -412,6 +412,10 @@ Polkadot:
   JAM](https://forum.polkadot.network/t/post-quantum-cryptography-roadmap-for-polkadot-and-jam/13232) -
   "We use both [**Falcon and Dilithium**] in different parts of the Polkadot protocol to replace all signature schemes."
 
+Quantova:
+
+* [Quantova post quantum architecture and benchmark report](https://github.com/quantova-inc/quantova-post-quantum) - "A Layer 1 that is post quantum at every layer, with ML-KEM (FIPS 203) for network key exchange, ML-DSA (FIPS 204) for consensus and account signatures, and SLH-DSA (FIPS 205) as a hash based hedge, and no elliptic curve cryptography in the protocol."
+
 Ripple:
 
 * [Post-Quantum Readiness on the XRP Ledger](https://ripple.com/insights/post-quantum-readiness-on-the-xrp-ledger/)
