@@ -348,6 +348,7 @@ JavaScript:
 
 Rust:
 
+* [BetaBots-LLC/latticegate](https://github.com/BetaBots-LLC/latticegate) - ML-KEM, ML-DSA and ML-DSA JWTs (RFC 9964), with a WebAssembly package for JavaScript; experimental
 * [libcrux](https://crates.io/crates/libcrux) - Formally verified code
 * [RustCrypto/KEMs](https://github.com/RustCrypto/KEMs) - ML-KEM, FrodoKem
 * [RustCrypto/signatures](https://github.com/RustCrypto/signatures) - ML-DSA, SLH-DSA, LMS
