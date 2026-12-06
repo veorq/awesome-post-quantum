@@ -453,4 +453,5 @@ Zcash:
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
+* [qshift open-source tracker](https://qshiftlabs.com/open-source) - Weekly post-quantum readiness grades of 66 open-source projects, each finding linked to its line of code; Apache-2.0 scanner
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
