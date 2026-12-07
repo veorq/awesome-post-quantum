@@ -339,6 +339,7 @@ Go:
 
 JavaScript:
 
+* [cifer-security/cifer-sdk](https://github.com/cifer-security/cifer-sdk) - TypeScript/JavaScript SDK for ML-KEM-768 (FIPS 203) + AES-256-GCM threshold encryption
 * [paulmillr/noble-post-quantum](https://github.com/paulmillr/noble-post-quantum) - ML-KEM, ML-DSA, SLH-DSA, Falcon, and hybrids
 
 
