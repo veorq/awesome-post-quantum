@@ -430,6 +430,10 @@ Zcash:
 
 * [ZIP-2005: Orchard Quantum Recoverability](https://zips.z.cash/zip-2005)
 
+Base / AI Agents:
+
+* [ORI Sovereign Garden](https://ori-sovereign-portal.chanathep-b.workers.dev/) - Live NIST FIPS 204 **ML-DSA-65** payload attestation & free signature verification API (`/api/v1/pq/verify`) paired with deterministic AI Guardrail scanning on Base Mainnet ([GitHub](https://github.com/chanathepb-netizen/ori-sovereign-portal)).
+
 
 ## Research surveys
 
