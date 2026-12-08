@@ -430,6 +430,10 @@ Zcash:
 
 * [ZIP-2005: Orchard Quantum Recoverability](https://zips.z.cash/zip-2005)
 
+ZETAPHY:
+
+* [ZETAPHY quantum readiness: from 55 to 100](https://github.com/pospos191-alt/zetaphy/blob/main/docs/QUANTUM-READINESS.md) - Cosmos SDK + EVM chain where accounts can be controlled by **ML-DSA-44** keys and every block vote carries an ML-DSA-44 signature next to ed25519; a scored inventory of what is still classical
+
 
 ## Research surveys
 
