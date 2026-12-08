@@ -398,6 +398,7 @@ Circle/Arc:
 
 Ethereum:
 
+* [ERC-8441: Hybrid post-quantum stealth address scheme](https://eips.ethereum.org/EIPS/eip-8441) - Draft. ERC-5564 stealth addresses whose announcements combine **ML-KEM-768** with secp256k1 ECDH, so a later quantum attacker cannot link payments to their recipient; spending stays on secp256k1
 * [Post-quantum cryptography on Ethereum](https://ethereum.org/roadmap/future-proofing/quantum-resistance/)
 * [pq.ethereum.org](https://pq.ethereum.org/)
 * [Lean Consensus R&D Progress](https://leanroadmap.org/)
