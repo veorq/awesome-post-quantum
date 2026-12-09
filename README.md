@@ -454,3 +454,4 @@ Zcash:
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
+* [Quantum Baseline](https://quantumbaseline.com) - Passive check of whether a public server negotiates hybrid post-quantum key exchange (X25519MLKEM768), in the browser or from a terminal with curl; free, with paid reports
