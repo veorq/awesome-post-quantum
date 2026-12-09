@@ -448,6 +448,7 @@ Zcash:
 * [[PQ]probe](https://pqprobe.com/app)
 * [Awesome PQC Resources](https://github.com/bro256/Awesome-PQC-Resources)
 * [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software)
+* [Post-Quantum Test](https://postquantumtest.io/) - Free check of whether a domain negotiates hybrid ML-KEM key exchange, with [open data on 873 popular sites](https://postquantumtest.io/study) (CC BY 4.0)
 * [PQC Crypto Registry](https://registry.projecteleven.com/) - By Project Eleven
 * [PQCrypto Usage & Deployment](https://ianix.com/pqcrypto/pqcrypto-deployment.html)
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
