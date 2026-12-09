@@ -335,6 +335,7 @@ C:
 
 Go:
 
+* [chainpq](https://github.com/Pantani/chainpq) - Experimental post-quantum HD wallet toolkit: BIP-39, PQHD derivation, and ML-DSA (FIPS 204) signatures
 * [Go crypto/mlkem](https://pkg.go.dev/crypto/mlkem) - Official Go implementation of Kyber/ML-KEM
 
 JavaScript:
