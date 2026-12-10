@@ -452,5 +452,6 @@ Zcash:
 * [PQCrypto Usage & Deployment](https://ianix.com/pqcrypto/pqcrypto-deployment.html)
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
+* [Post-Quantum Ready](https://github.com/nirholas/post-quantum-ready) - Open-source scanner that grades any website over a live TLS 1.3 handshake (hybrid ML-KEM, server PQ preference, CNSA 2.0 groups, P-256 CA distrust, certificate lifetimes); web, CLI and MCP server
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
