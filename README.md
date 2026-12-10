@@ -448,6 +448,7 @@ Zcash:
 * [[PQ]probe](https://pqprobe.com/app)
 * [Awesome PQC Resources](https://github.com/bro256/Awesome-PQC-Resources)
 * [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software)
+* [CipherMap 2027 PQC & 100-Day TLS Benchmark](https://www.ciphermap.io/benchmarks) - Passive TLS and Certificate Transparency benchmark of 5,818 domains across 6 verticals, 78 pre-scanned OSS library PQC scorecards, and an open-source [ML-DSA 4KB cookie reproducer](https://github.com/Ciphermap-io/ml-dsa-4kb-cookie-crash)
 * [PQC Crypto Registry](https://registry.projecteleven.com/) - By Project Eleven
 * [PQCrypto Usage & Deployment](https://ianix.com/pqcrypto/pqcrypto-deployment.html)
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
