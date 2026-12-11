@@ -353,6 +353,10 @@ Rust:
 * [RustCrypto/signatures](https://github.com/RustCrypto/signatures) - ML-DSA, SLH-DSA, LMS
 * [orion-rs/orion](https://github.com/orion-rs/orion) - ML-KEM, ML-DSA
 
+V:
+
+* [vlang-science/vpqc](https://github.com/vlang-science/vpqc) - Pure-V ML-KEM and SLH-DSA, ML-DSA over the V standard library; ML-KEM-768 checked against NIST ACVP vectors; pre-audit, not production-ready
+
 Zig:
 
 * [std.crypto](https://www.mintlify.com/ziglang/zig/api/crypto) -
