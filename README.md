@@ -49,7 +49,7 @@ Selected announcements by governments and tech companies:
 * Dec 4 - 🇸🇬 Singapore: [CSA: Recent PQC research findings](https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020/)
 * Dec 4 - 🇫🇷 France: [ANSSI: AI advances and their impact on cryptography](https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/)
 
-* Dec 5 🇨🇦 Canada: [Cyber Centre: Preparing for future cryptographic threats](https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats)
+* Dec 5 - 🇨🇦 Canada: [Cyber Centre: Preparing for future cryptographic threats](https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats)
 * Dec 5 - Anthropic and OpenAI: [Joint disclosure](https://www.anthropic.com/news/joint-statement-cryptography) (OpenAI [version](https://openai.com/index/joint-statement-recent-advances-cryptography/))
 
 * Dec 7 - Linux Foundation / PQCA: [Post-Quantum Cryptography Migration Explained—and How PQCA Helps](https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps/)
