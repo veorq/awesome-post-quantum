@@ -437,6 +437,7 @@ Circle/Arc:
 Ethereum:
 
 * [ERC-8441: Hybrid post-quantum stealth address scheme](https://eips.ethereum.org/EIPS/eip-8441) 
+* [ERC-8443: Quantum Bridge Shield](https://eips.ethereum.org/EIPS/eip-8443)
 * [Post-quantum cryptography on Ethereum](https://ethereum.org/roadmap/future-proofing/quantum-resistance/)
 * [pq.ethereum.org](https://pq.ethereum.org/)
 * [Lean Consensus R&D Progress](https://leanroadmap.org/)
