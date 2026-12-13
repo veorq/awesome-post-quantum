@@ -28,29 +28,29 @@ If you notice errors or obsolete content, please file a PR or an issue.
 
 Selected announcements by governments and tech companies:
 
-* Dec 2 - [NSA: Immediate Actions to Push Toward Post-Quantum](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
-* Dec 2 - [Joint ONCD, NSA and CISA statement](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf) 
-* Dec 2 - [Industry joint statement](https://openai.com/index/joint-statement-post-quantum-cryptography/) by Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle ([Anthropic version](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)).
-* Dec 2 - [AWS: Accelerating the adoption of post-quantum cryptography](https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/)
-* Dec 2 - [UK NCSC statement](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)
+* Dec 2 - 🇺🇸 US: [NSA: Immediate Actions to Push Toward Post-Quantum](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+* Dec 2 - 🇺🇸 US: [Joint ONCD, NSA and CISA statement](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf) 
+* Dec 2 - [Industry joint statement](https://openai.com/index/joint-statement-post-quantum-cryptography/) by Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle (Anthropic [version](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)).
+* Dec 2 - AWS: [Accelerating the adoption of post-quantum cryptography](https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/)
+* Dec 2 - 🇬🇧 UK: [NCSC statement](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)
 
-* Dec 3 - [Cloudflare: Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/); [How Cloudflare is upgrading your domain's cryptography](https://blog.cloudflare.com/pq-your-domain/)
-* Dec 3 - [Google: Supporting the U.S. government's guidance](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/); [Chrome's HTTPS
+* Dec 3 - Cloudflare: [Project Quantum Leap: fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/); [How your domain's cryptography is being upgraded](https://blog.cloudflare.com/pq-your-domain/)
+* Dec 3 - Google: [Supporting the U.S. government's guidance](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/); [Chrome's HTTPS
   update](https://blog.google/security/keeping-https-connections-safe-in-chrome/) 
-* Dec 3 - [DigiCert's migration playbook](https://www.digicert.com/blog/digicert-is-quantum-ready)
-* Dec 3 - [Australia ASD: Acting now on post-quantum cryptography](https://www.cyber.gov.au/blog/acting-now-on-post-quantum-cryptography)
-* Dec 3 - [Netherlands NCSC: Start migrating to post-quantum cryptography](https://www.ncsc.nl/nieuws/ga-aan-de-slag-met-de-migratie-naar-post-quantumcryptografie)
-* Dec 3 - [Germany BSI statement](https://de.linkedin.com/posts/bsibund_angesichts-der-j%C3%BCngsten-entwicklungen-activity-7534179841575698432-2Kok)
+* Dec 3 - DigiCert: [Migration playbook](https://www.digicert.com/blog/digicert-is-quantum-ready)
+* Dec 3 - 🇦🇺 Australia: [ASD: Acting now on post-quantum cryptography](https://www.cyber.gov.au/blog/acting-now-on-post-quantum-cryptography)
+* Dec 3 - 🇳🇱 Netherlands: [NCSC: Start migrating to post-quantum cryptography](https://www.ncsc.nl/nieuws/ga-aan-de-slag-met-de-migratie-naar-post-quantumcryptografie)
+* Dec 3 - 🇩🇪 Germany: [BSI statement](https://de.linkedin.com/posts/bsibund_angesichts-der-j%C3%BCngsten-entwicklungen-activity-7534179841575698432-2Kok)
 
-* Dec 4 - [Singapore CSA: Recent PQC research findings](https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020/)
-* Dec 4 - [France ANSSI: AI advances and their impact on cryptography](https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/)
+* Dec 4 - 🇸🇬 Singapore: [CSA: Recent PQC research findings](https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020/)
+* Dec 4 - 🇫🇷 France: [ANSSI: AI advances and their impact on cryptography](https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/)
 
-* Dec 5 [Canada Cyber Centre: Preparing for future cryptographic threats](https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats)
-* Dec 5 - [Anthropic and OpenAI joint disclosure](https://www.anthropic.com/news/joint-statement-cryptography) ([OpenAI version](https://openai.com/index/joint-statement-recent-advances-cryptography/))
+* Dec 5 🇨🇦 Canada: [Cyber Centre: Preparing for future cryptographic threats](https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats)
+* Dec 5 - Anthropic and OpenAI: [Joint disclosure](https://www.anthropic.com/news/joint-statement-cryptography) (OpenAI [version](https://openai.com/index/joint-statement-recent-advances-cryptography/))
 
-* Dec 8 - [Anthropic cryptanalysis safeguards](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
+* Dec 8 - Anthropic: [Cryptanalysis safeguards](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
 
-* Dec 9 - [South Korea MSIT: PQC transition results](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792869&pWise=mSub&pWiseSub=C2)
+* Dec 9 - 🇰🇷 South Korea: [MSIT: PQC transition results](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792869&pWise=mSub&pWiseSub=C2)
 
 
 ## U.S. standards and guidelines
