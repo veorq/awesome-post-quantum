@@ -40,12 +40,13 @@ Selected announcements by governments and tech companies:
 * Dec 3 - Google: [Supporting the U.S. government's guidance](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/); [Chrome's HTTPS
   update](https://blog.google/security/keeping-https-connections-safe-in-chrome/) 
 * Dec 3 - IBM: [Advances quantum-safe security as US officials call for faster action](https://www.ibm.com/think/news/ibm-advances-quantum-safe-security-nsa-post-quantum-cryptography)
-* Dec 4 - Microsoft: [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/)
 * Dec 3 - Mozilla: [Accelerating our post-quantum transition](https://blog.mozilla.org/en/mozilla/post-quantum-transition/)
 * Dec 3 - 🇦🇺 Australia: [ASD: Acting now on post-quantum cryptography](https://www.cyber.gov.au/blog/acting-now-on-post-quantum-cryptography)
 * Dec 3 - 🇩🇪 Germany: [BSI statement](https://de.linkedin.com/posts/bsibund_angesichts-der-j%C3%BCngsten-entwicklungen-activity-7534179841575698432-2Kok)
 * Dec 3 - 🇳🇱 Netherlands: [NCSC: Start migrating to post-quantum cryptography](https://www.ncsc.nl/nieuws/ga-aan-de-slag-met-de-migratie-naar-post-quantumcryptografie)
+* Dec 3 - 🇳🇴 Norway: [NSM recommends a rapid transition to quantum-safe cryptography](https://nsm.no/aktuelt/nsm-anbefaler-en-rask-overgang-til-kvantesikker-kryptografi)
 
+* Dec 4 - Microsoft: [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/)
 * Dec 4 - 🇫🇷 France: [ANSSI: AI advances and their impact on cryptography](https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/)
 * Dec 4 - 🇸🇬 Singapore: [CSA: Recent PQC research findings](https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020/)
 
