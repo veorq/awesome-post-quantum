@@ -437,6 +437,7 @@ Circle/Arc:
 Ethereum:
 
 * [ERC-8441: Hybrid post-quantum stealth address scheme](https://eips.ethereum.org/EIPS/eip-8441) 
+* [ERC-8543: Post-Quantum Recovery Registry](https://github.com/ethereum/ERCs/pull/2313) - Draft. A singleton registry where accounts commit to a post-quantum key while secp256k1 is still safe; after the first write only a hash secret, never ECDSA, can change the entry
 * [Post-quantum cryptography on Ethereum](https://ethereum.org/roadmap/future-proofing/quantum-resistance/)
 * [pq.ethereum.org](https://pq.ethereum.org/)
 * [Lean Consensus R&D Progress](https://leanroadmap.org/)
