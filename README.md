@@ -34,22 +34,29 @@ Selected announcements by governments and tech companies:
 * Dec 2 - AWS: [Accelerating the adoption of post-quantum cryptography](https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/)
 * Dec 2 - 🇬🇧 UK: [NCSC statement](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)
 
+* Dec 3 - Cisco: [AI Just Stress-Tested Post-Quantum Cryptography. Don't Pause. Accelerate.](https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate)
 * Dec 3 - Cloudflare: [Project Quantum Leap: fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/); [How your domain's cryptography is being upgraded](https://blog.cloudflare.com/pq-your-domain/)
 * Dec 3 - Google: [Supporting the U.S. government's guidance](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/); [Chrome's HTTPS
   update](https://blog.google/security/keeping-https-connections-safe-in-chrome/) 
+* Dec 3 - IBM: [Advances quantum-safe security as US officials call for faster action](https://www.ibm.com/think/news/ibm-advances-quantum-safe-security-nsa-post-quantum-cryptography)
 * Dec 3 - DigiCert: [Migration playbook](https://www.digicert.com/blog/digicert-is-quantum-ready)
+* Dec 3 - Mozilla: [Accelerating our post-quantum transition](https://blog.mozilla.org/en/mozilla/post-quantum-transition/)
 * Dec 3 - 🇦🇺 Australia: [ASD: Acting now on post-quantum cryptography](https://www.cyber.gov.au/blog/acting-now-on-post-quantum-cryptography)
 * Dec 3 - 🇳🇱 Netherlands: [NCSC: Start migrating to post-quantum cryptography](https://www.ncsc.nl/nieuws/ga-aan-de-slag-met-de-migratie-naar-post-quantumcryptografie)
 * Dec 3 - 🇩🇪 Germany: [BSI statement](https://de.linkedin.com/posts/bsibund_angesichts-der-j%C3%BCngsten-entwicklungen-activity-7534179841575698432-2Kok)
 
+* Dec 4 - Microsoft: [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/)
 * Dec 4 - 🇸🇬 Singapore: [CSA: Recent PQC research findings](https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020/)
 * Dec 4 - 🇫🇷 France: [ANSSI: AI advances and their impact on cryptography](https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/)
 
 * Dec 5 🇨🇦 Canada: [Cyber Centre: Preparing for future cryptographic threats](https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats)
 * Dec 5 - Anthropic and OpenAI: [Joint disclosure](https://www.anthropic.com/news/joint-statement-cryptography) (OpenAI [version](https://openai.com/index/joint-statement-recent-advances-cryptography/))
 
+* Dec 7 - Linux Foundation / PQCA: [Post-Quantum Cryptography Migration Explained—and How PQCA Helps](https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps/)
+
 * Dec 8 - Anthropic: [Cryptanalysis safeguards](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
 
+* Dec 9 - Oracle: [Post-Quantum Cryptography at Oracle: Accelerating Our Path, Together](https://blogs.oracle.com/security/post-quantum-cryptography-at-oracle-accelerating-our-path-together)
 * Dec 9 - 🇰🇷 South Korea: [MSIT: PQC transition results](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792869&pWise=mSub&pWiseSub=C2)
 
 
