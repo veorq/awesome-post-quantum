@@ -487,6 +487,7 @@ Zcash:
 * [[PQ]probe](https://pqprobe.com/app)
 * [Awesome PQC Resources](https://github.com/bro256/Awesome-PQC-Resources)
 * [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software)
+* [Gadriel: How to enable X25519MLKEM768 hybrid TLS](https://gadriel.ai/quantum-assurance/enable-x25519mlkem768-hybrid-tls)
 * [PQC Crypto Registry](https://registry.projecteleven.com/) - By Project Eleven
 * [PQCrypto Usage & Deployment](https://ianix.com/pqcrypto/pqcrypto-deployment.html)
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
