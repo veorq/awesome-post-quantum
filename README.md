@@ -386,6 +386,7 @@ JavaScript:
 
 Rust:
 
+* [bhesaniaaarish/abri](https://github.com/bhesaniaaarish/abri) - Hybrid ML-KEM, FrodoKEM, HQC and P-384 key combining with composite ML-DSA signatures (research release, not yet audited)
 * [libcrux](https://crates.io/crates/libcrux) - Formally verified code
 * [RustCrypto/KEMs](https://github.com/RustCrypto/KEMs) - ML-KEM, FrodoKem
 * [RustCrypto/signatures](https://github.com/RustCrypto/signatures) - ML-DSA, SLH-DSA, LMS
