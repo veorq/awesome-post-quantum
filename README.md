@@ -428,6 +428,11 @@ Bitcoin:
 * [Lattice-based Signature Schemes for Bitcoin](https://eprint.iacr.org/2026/1628)
 * [OP_CHECKSHRINCS: A Hash-Based Signature Opcode for Post-Quantum Bitcoin](https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin/)
 
+Blazar Bot Chain:
+
+* [Blazar Bot Chain specification](https://github.com/cannergtfo-commits/blazar-bot-chain/blob/main/SPEC.md) - proof-of-work layer 1, beta mainnet live since December 2026 (no external audit yet): **ML-DSA-65** (FIPS 204) for account, node-identity and channel signatures, SHA3-256 for all consensus commitments, SLH-DSA reserved.
+* [Quantum resistance overview](https://github.com/cannergtfo-commits/blazar-bot-chain#quantum-resistance) - includes QUIC transport with hybrid **X25519MLKEM768** key exchange.
+
 Circle/Arc:
 
 * [Circle’s Post-Quantum Security
