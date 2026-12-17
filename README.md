@@ -487,7 +487,9 @@ Zcash:
 * [[PQ]probe](https://pqprobe.com/app)
 * [Awesome PQC Resources](https://github.com/bro256/Awesome-PQC-Resources)
 * [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software)
+* [awesome-pqc-migration](https://github.com/QuantumGenieAI/awesome-pqc-migration) - Reading list ordered from cryptographic inventory to a hybrid TLS pilot, with an offline searchable catalogue
 * [PQC Crypto Registry](https://registry.projecteleven.com/) - By Project Eleven
+* [PQC TLS Checker](https://github.com/QuantumGenieAI/pqc-tls-checker) - Classifies the key exchange negotiated in a TLS session (classical, hybrid ML-KEM or ML-KEM only) from OpenSSL transcripts; pairs with [Cryptographic Test Lab](https://github.com/QuantumGenieAI/cryptographic-test-lab) for local hybrid TLS 1.3 handshakes
 * [PQCrypto Usage & Deployment](https://ianix.com/pqcrypto/pqcrypto-deployment.html)
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
