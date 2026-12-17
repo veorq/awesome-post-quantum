@@ -413,6 +413,11 @@ Zig:
 
 Official documentation, plan, proposals, and specifications:
 
+Aere Network:
+
+* [AIP-22: Post-Quantum-Only Finality](https://git.aere.network/aere-network/aere-research/src/branch/main/aips/AIP-22.md) - specification of a QBFT consensus signed with **Falcon-512**, with **SLH-DSA-SHA2-128s** as a second scheme in every 128th block
+* [What is post-quantum on Aere today](https://aere.network/post-quantum) - what is live, what is still classical, and how to check it
+
 Algorand:
 
 * [Algorand Post-Quantum Roadmap](https://algorand.co/blog/algorand-post-quantum-cryptography-roadmap)
