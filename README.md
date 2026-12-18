@@ -349,6 +349,7 @@ Tencent:
 
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
+* [PQMesh](https://github.com/nazeeh111/PQMesh) - Experimental fixed-profile post-quantum DTLS 1.3 handshake replay and sleepy IPv6 link simulation study (MIT)
 
 
 ### General-purpose libraries with PQC support
