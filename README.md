@@ -492,4 +492,5 @@ Zcash:
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
+* [QuorumProof Ed25519 vs ML-DSA Release Signing Guide](https://quorumproof.com/blog/ed25519-vs-ml-dsa-release-signing/) - Practical comparison of Ed25519 and post-quantum release artifact signing, paired with offline SLH-DSA witness verification in [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify)
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
