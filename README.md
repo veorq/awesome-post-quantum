@@ -451,6 +451,10 @@ Polkadot:
   JAM](https://forum.polkadot.network/t/post-quantum-cryptography-roadmap-for-polkadot-and-jam/13232) -
   "We use both [**Falcon and Dilithium**] in different parts of the Polkadot protocol to replace all signature schemes."
 
+Rime:
+
+* [Rime](https://github.com/rime-network/rime) - Quantum-resistant PoW UTXO blockchain in Rust with default dual ML-DSA-65 + SLH-DSA-SHAKE-128s signatures and hybrid X25519 + ML-KEM-768 P2P.
+
 Ripple:
 
 * [Post-Quantum Readiness on the XRP Ledger](https://ripple.com/insights/post-quantum-readiness-on-the-xrp-ledger/)
