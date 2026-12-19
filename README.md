@@ -60,6 +60,9 @@ Selected announcements by governments and tech companies:
 * Dec 9 - Oracle: [Post-Quantum Cryptography at Oracle: Accelerating Our Path, Together](https://blogs.oracle.com/security/post-quantum-cryptography-at-oracle-accelerating-our-path-together)
 * Dec 9 - 🇰🇷 South Korea: [MSIT: PQC transition results](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792869&pWise=mSub&pWiseSub=C2)
 
+* Dec 18 - Microsoft: [Accelerating the transition to stronger cryptography](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/)
+* Dec 18 - 🇫🇷 France: [ANSSI: Elliptic curves and the post-quantum transition](https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/)
+
 
 ## U.S. standards and guidelines
 
@@ -411,66 +414,25 @@ Zig:
 
 ## Blockchains
 
-Official documentation, plan, proposals, and specifications:
-
-Algorand:
-
-* [Algorand Post-Quantum Roadmap](https://algorand.co/blog/algorand-post-quantum-cryptography-roadmap)
-* [Technical Brief: Quantum-resistant transactions on Algorand with Falcon signatures](https://algorand.co/blog/technical-brief-quantum-resistant-transactions-on-algorand-with-falcon-signatures)
-* [Algorand Post-Quantum Ledger: Securing the ledger, one account type at a time](https://algorand.co/blog/algorand-post-quantum-ledger)
-* [Deterministic Falcon Signatures](https://github.com/algorandfoundation/specs/blob/master/_archive/dev/cryptographic-specs/falcon-deterministic.pdf)
+Post-quantum migration plans, proposals, and specifications for Bitcoin and Ethereum.
 
 Bitcoin:
 
-* [BIP-?: SHRINCS: A Compact Hash-Based Signature Scheme](https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md)
 * [BIP-360: Pay-to-Merkle-Root (P2MR)](https://bip360.org/)
 * [BIP-361: Post Quantum Migration and Legacy Signature Sunset](https://www.bip361.org/)
 * [BIP-362: Output Public Key Exposure Classification](https://github.com/bitcoin/bips/pull/2294)
+* [BIP-363: SHRINCS, a hash-based semi-stateful signature scheme](https://github.com/bitcoin/bips/pull/2407)
 * [Lattice-based Signature Schemes for Bitcoin](https://eprint.iacr.org/2026/1628)
 * [OP_CHECKSHRINCS: A Hash-Based Signature Opcode for Post-Quantum Bitcoin](https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin/)
-
-Circle/Arc:
-
-* [Circle’s Post-Quantum Security
-  Roadmap](https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/PDFs/quantum_paper.pdf) -
-  "Arc will deploy a precompiled post-quantum signature verifier on mainnet (**SLH-DSA-SHA2-128s**) so smart accounts can validate post-quantum signatures on-chain."
 
 Ethereum:
 
 * [ERC-8441: Hybrid post-quantum stealth address scheme](https://eips.ethereum.org/EIPS/eip-8441) 
 * [ERC-8443: Quantum Bridge Shield](https://eips.ethereum.org/EIPS/eip-8443)
-* [ERC-8543: Post-Quantum Recovery Registry](https://eip.tools/eip/8543) - Draft, deployed and verified on Ethereum, Base, Arbitrum One and OP Mainnet. A singleton registry where accounts commit to a post-quantum key while secp256k1 is still safe; after the first write only a hash secret, never ECDSA, can change the entry. [Discussion](https://ethereum-magicians.org/t/erc-8543-post-quantum-recovery-registry/30626), [live registry](https://etherscan.io/address/0x0000000000002128fD14004c9f5EA831e93f2022#code)
+* [ERC-8543: Post-Quantum Recovery Registry](https://eip.tools/eip/8543) ([discussion](https://ethereum-magicians.org/t/erc-8543-post-quantum-recovery-registry/30626), [Ethereum deployment](https://etherscan.io/address/0x0000000000002128fD14004c9f5EA831e93f2022#code))
+* [Lean Consensus R&D Progress](https://leanroadmap.org/)
 * [Post-quantum cryptography on Ethereum](https://ethereum.org/roadmap/future-proofing/quantum-resistance/)
 * [pq.ethereum.org](https://pq.ethereum.org/)
-* [Lean Consensus R&D Progress](https://leanroadmap.org/)
-
-NEAR:
-
-* [Preparing NEAR for the Quantum Computing Era](https://www.near.org/blog/making-near-protocol-post-quantum-safe) - "The Near One team (...) decided to start with FIPS-204 (**ML-DSA**, prev. Dilithium)"
-
-Polkadot:
-
-* [Post Quantum Cryptography Roadmap for Polkadot and
-  JAM](https://forum.polkadot.network/t/post-quantum-cryptography-roadmap-for-polkadot-and-jam/13232) -
-  "We use both [**Falcon and Dilithium**] in different parts of the Polkadot protocol to replace all signature schemes."
-
-Ripple:
-
-* [Post-Quantum Readiness on the XRP Ledger](https://ripple.com/insights/post-quantum-readiness-on-the-xrp-ledger/)
-
-Solana:
-
-* [Quantumglow: Will Solana’s Performance Survive Quantum Computing?](https://www.anza.xyz/blog/quantumglow-will-solana%E2%80%99s-performance-survive-quantum-computing) - "we propose a **hash-based (XMSS-style)** signature scheme tailored specifically to Quantumglow"
-* [Securing Solana Against a Powerful Quantum Adversary](https://www.anza.xyz/blog/securing-solana-against-a-powerful-quantum-adversary)
-* [Solana’s Quantum Readiness](https://solana.com/news/quantum-readiness) - "The alignment around **Falcon** reflects extensive research around Solana’s quantum resiliency. "
-
-Sui:
-
-* [Making Sui Quantum Ready](https://www.sui.io/blog/making-sui-quantum-ready) - "Sui is adding [...] **ML-DSA-65** as a native protocol signature scheme for everyday accounts, and **hash-based SLH-DSA-SHA2-128s** inside Move smart contracts for high-value vaults."
-
-Zcash:
-
-* [ZIP-2005: Orchard Quantum Recoverability](https://zips.z.cash/zip-2005)
 
 
 ## Research surveys
