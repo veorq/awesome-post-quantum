@@ -349,6 +349,7 @@ Tencent:
 
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
+* [pq-doctor](https://github.com/fakiolinho/pq-doctor) - Read-only audit of negotiated post-quantum key exchange across hosts, containers, clusters and applications, with a remediation plan and CycloneDX CBOM
 
 
 ### General-purpose libraries with PQC support
