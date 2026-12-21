@@ -353,6 +353,7 @@ Tencent:
 
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
+* [PQ-Fold](https://github.com/pqfold/pqfold) - Embeddable C11 sans-IO PQ stream transport library (ML-KEM-1024, HQC-5, ML-DSA-87 via liboqs) with adaptive FEC
 
 
 ### General-purpose libraries with PQC support
