@@ -351,6 +351,7 @@ Tencent:
 
 ## PQC software
 
+* [pqaudit](https://github.com/techwithshadab/pqaudit) - Readiness auditor: scans source, dependencies, certificates and IaC, probes live TLS 1.3 and SSHv2, outputs CycloneDX CBOM and SARIF; Python standard library only
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
 
