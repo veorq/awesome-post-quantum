@@ -394,6 +394,7 @@ Rust:
 * [RustCrypto/KEMs](https://github.com/RustCrypto/KEMs) - ML-KEM, FrodoKem
 * [RustCrypto/signatures](https://github.com/RustCrypto/signatures) - ML-DSA, SLH-DSA, LMS
 * [orion-rs/orion](https://github.com/orion-rs/orion) - ML-KEM, ML-DSA
+* [cleitonaugusto/pqm](https://github.com/cleitonaugusto/pqm) - Post-quantum software supply-chain signing: ML-DSA-87 package signatures, an SLH-DSA (hash-based) root with key rotation/revocation, and DSSE/in-toto envelopes; built on RustCrypto
 
 Zig:
 
