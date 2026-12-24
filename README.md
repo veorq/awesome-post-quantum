@@ -459,3 +459,4 @@ Ethereum:
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
+* [Voidly Pre-Q-Day PQ TLS Readiness](https://github.com/voidly-ai/voidly-verify) - Open-source CLI that probes any host list for hybrid post-quantum TLS key exchange (`X25519MLKEM768`), with JSON output and a `--fail-on-classical` CI gate
