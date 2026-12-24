@@ -435,6 +435,10 @@ Ethereum:
 * [Post-quantum cryptography on Ethereum](https://ethereum.org/roadmap/future-proofing/quantum-resistance/)
 * [pq.ethereum.org](https://pq.ethereum.org/)
 
+Solana:
+
+* [QubitStead Policy-Vault](https://github.com/Nagesy7/qubitstead-policy-vault) - Rust sBPF vault program on Solana devnet that verifies WOTS+ one-time signatures under a Merkle root on-chain, with delegate spend caps and Lean 4 proofs; unaudited
+
 
 ## Research surveys
 
