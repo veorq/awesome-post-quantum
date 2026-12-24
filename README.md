@@ -352,6 +352,7 @@ Tencent:
 ## PQC software
 
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
+* [SecMesh](https://github.com/BoogerCheeseOnRye/SecMesh) - Alpha post-quantum on-device security: browser defense console and sealed peer links with hybrid Ed25519 + ML-DSA-87 + SLH-DSA-SHA2-256f identity and a tri-hybrid X448 + ML-KEM-1024 + FrodoKEM-1344 key exchange; JavaScript, with a Python launcher on PyPI (`secmesh`); MIT
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
 
 
