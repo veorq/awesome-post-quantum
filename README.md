@@ -456,6 +456,7 @@ Ethereum:
 * [PQC Crypto Registry](https://registry.projecteleven.com/) - By Project Eleven
 * [PQCrypto Usage & Deployment](https://ianix.com/pqcrypto/pqcrypto-deployment.html)
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
+* [PQC-Radar](https://github.com/R7lab/pqc-radar) - Zero-dependency Python stdlib TLS 1.3 (`X25519MLKEM768`, RFC 10024) and SSH-2 `KEXINIT` wire prober with a daily GitHub Actions leaderboard across 50 top hosts ([live site](https://r7lab.github.io/pqc-radar/))
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
