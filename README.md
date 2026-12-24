@@ -459,3 +459,4 @@ Ethereum:
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
+* [qverify](https://github.com/QuantatestGlobal/qverify) - Offline NIST FIPS 204 (ML-DSA-87) cryptographic evidence and PQC CBOM verifier in pure Go standard library crypto, with zero external dependencies (Apache-2.0).
