@@ -459,3 +459,4 @@ Ethereum:
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
+* [QuantumCrypto.dev](https://www.quantumcrypto.dev/) - Primary-sourced post-quantum readiness tracker for 128 blockchains, 71 wallets, reproducible mainnet PQ proofs, global PQC deadlines, and daily OpenSSL 3.5+ crypto web/RPC TLS scans (CC BY 4.0)
