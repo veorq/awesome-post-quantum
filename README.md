@@ -353,6 +353,7 @@ Tencent:
 
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
+* [Rosenpass](https://github.com/rosenpass/rosenpass) - Post-quantum-secure VPN key exchange for WireGuard
 
 
 ### General-purpose libraries with PQC support
