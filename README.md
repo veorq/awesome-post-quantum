@@ -453,6 +453,7 @@ Ethereum:
 * [[PQ]probe](https://pqprobe.com/app)
 * [Awesome PQC Resources](https://github.com/bro256/Awesome-PQC-Resources)
 * [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software)
+* [Post-quantum readiness workbook (PDF)](https://breakfixlabs.com/pqc-readiness-workbook.pdf) - A migration planning exercise for two fictional payment sites, by BreakFix Labs
 * [PQC Crypto Registry](https://registry.projecteleven.com/) - By Project Eleven
 * [PQCrypto Usage & Deployment](https://ianix.com/pqcrypto/pqcrypto-deployment.html)
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
