@@ -353,6 +353,7 @@ Tencent:
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
 * [Rosenpass](https://github.com/rosenpass/rosenpass) - Post-quantum-secure VPN key exchange for WireGuard
+* [QorHub](https://github.com/ConWan30/qorhub) - Offline Rust `no_std` / Wasm post-quantum checker for signed agent work logs and DSSE envelopes using RFC 10073 (`mldsa65-ed25519-sha512`) hybrid signatures
 
 
 ### General-purpose libraries with PQC support
