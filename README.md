@@ -408,6 +408,7 @@ Zig:
 * [OpenSSL](https://www.openssl.org/)
 * [Go crypto/tls](https://github.com/golang/go/tree/master/src/crypto/tls)
 * [wolfSSL](https://github.com/wolfSSL/wolfssl)
+* [PQMesh](https://github.com/nazeeh111/PQMesh) - Experimental mutually authenticated post-quantum DTLS 1.3 endpoints and reproducible benchmarks
 
 ### SSH implementations with PQC support
 
