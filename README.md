@@ -173,6 +173,7 @@ Israel:
 
 Japan:
 
+* [CRYPTREC Ciphers List](https://www.cryptrec.go.jp/list/cryptrec-ls-0001-2026.pdf#page=3) (Table 2: Post-Quantum Cryptography List, December 25, 2026, in Japanese)
 * [Guidelines](https://www.cryptrec.go.jp/report/cryptrec-gl-2007-2024.pdf) (including PQC) by [CRYPTREC](https://www.cryptrec.go.jp/en/)
 
 Malaysia:
