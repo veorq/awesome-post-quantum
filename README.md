@@ -462,3 +462,4 @@ Ethereum:
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
+* [Voidly PQ TLS Readiness Scorecard](https://voidly.ai/pq-scorecard) - Dated single-handshake TLS 1.3 probes of 82 public endpoints: hybrid ML-KEM key exchange vs. post-quantum certificate signatures, with raw JSON and a stated methodology
