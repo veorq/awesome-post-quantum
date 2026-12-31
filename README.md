@@ -63,6 +63,8 @@ Selected announcements by governments and tech companies:
 * Dec 18 - Microsoft: [Accelerating the transition to stronger cryptography](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/)
 * Dec 18 - 🇫🇷 France: [ANSSI: Elliptic curves and the post-quantum transition](https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/)
 
+* Dec 30 - 🇺🇸 US: [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/) by ODNI, ONCD, NSA, CISA, and NIST
+
 
 ## U.S. standards and guidelines
 
