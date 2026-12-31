@@ -356,6 +356,7 @@ Tencent:
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
 * [Rosenpass](https://github.com/rosenpass/rosenpass) - Post-quantum-secure VPN key exchange for WireGuard
+* [Umbera core](https://github.com/UmberaAPP/UMBERA) - Protocol code of a messaging app in Rust and Kotlin: MLS groups on X-Wing, one-to-one messages and calls with X25519 + ML-KEM-1024
 
 
 ### General-purpose libraries with PQC support
