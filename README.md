@@ -385,6 +385,7 @@ Go:
 JavaScript:
 
 * [paulmillr/noble-post-quantum](https://github.com/paulmillr/noble-post-quantum) - ML-KEM, ML-DSA, SLH-DSA, Falcon, and hybrids
+* [umairinam76/PQStamp](https://github.com/umairinam76/Post-Quantum-Security) - Node.js CLI and Python library for interoperable ML-DSA-65 detached file signatures
 
 
 .NET:
