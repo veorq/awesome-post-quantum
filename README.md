@@ -19,6 +19,7 @@ If you notice errors or obsolete content, please file a PR or an issue.
   - [General-purpose libraries with PQC support](#general-purpose-libraries-with-pqc-support)
   - [PQC libraries and language-specific software](#pqc-libraries-and-language-specific-software)
   - [TLS implementations with PQC support](#tls-implementations-with-pqc-support)
+  - [Hash-based proof systems](#hash-based-proof-systems)
 - [Blockchains](#blockchains)
 - [Research surveys](#research-surveys)
 - [Other resources](#other-resources)
@@ -415,6 +416,15 @@ Zig:
 ### SSH implementations with PQC support
 
 * [OpenSSH](https://www.openssh.org/pq.html) 
+
+### Hash-based proof systems
+
+STARK provers, whose soundness rests on hash functions instead of pairings or elliptic curves ([background](https://eprint.iacr.org/2018/046)). Wrapping such a proof in a pairing-based SNARK, such as Groth16, loses this property.
+
+* [Miden VM](https://github.com/0xMiden/miden-vm) - Virtual machine with a STARK prover, in Rust, built on Plonky3
+* [Plonky3](https://github.com/Plonky3/Plonky3) - Toolkit for building STARK provers, in Rust, used by several zkVMs
+* [Stwo](https://github.com/starkware-libs/stwo) - Circle STARK prover and verifier, in Rust, used by Starknet
+* [Triton VM](https://github.com/TritonVM/triton-vm) - Virtual machine with a STARK prover and recursive verification, in Rust, used by Neptune Cash
 
 ## Blockchains
 
