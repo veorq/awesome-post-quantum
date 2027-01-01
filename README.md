@@ -356,6 +356,7 @@ Tencent:
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
 * [Rosenpass](https://github.com/rosenpass/rosenpass) - Post-quantum-secure VPN key exchange for WireGuard
+* [Karon](https://github.com/karon-sh/karon) - Open-source runtime CBOM and post-quantum TLS/SSH discovery daemon (X25519MLKEM768, sntrup761, CycloneDX 1.6)
 
 
 ### General-purpose libraries with PQC support
