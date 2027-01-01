@@ -356,6 +356,7 @@ Tencent:
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
 * [Rosenpass](https://github.com/rosenpass/rosenpass) - Post-quantum-secure VPN key exchange for WireGuard
+* [BloodChat](https://bloodchat.github.io/) - Post-quantum P2P communications framework using hybrid X25519 + ML-KEM-768, PQ-MLS, and SFrame
 
 
 ### General-purpose libraries with PQC support
