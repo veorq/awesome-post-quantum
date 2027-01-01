@@ -374,6 +374,7 @@ Does not include TLS implementations listed later:
 C:
 
 * [algorand/falcon](https://github.com/algorand/falcon) - Deterministic FALCON implementation
+* [bitcoin-2050/shrincs](https://github.com/bitcoin-2050/shrincs) - SHRINCS (BIP-363), verification proved in Rocq
 * [liboqs](https://github.com/open-quantum-safe/liboqs) - From [Open Quantum Safe](https://openquantumsafe.org/)
 * [mupq/pqm4](https://github.com/mupq/pqm4) - PQC library for the ARM Cortex-M4
 * [PQ Code Package](https://github.com/pq-code-package) - A Linux Foundation [PQCA](https://pqca.org/) project building high-assurance implementations of standards-track algorithms
@@ -393,6 +394,7 @@ JavaScript:
 
 Rust:
 
+* [bitcoin-2050/shrincs-rs](https://github.com/bitcoin-2050/shrincs-rs) - SHRINCS (BIP-363), verification proved in Lean 4
 * [libcrux](https://crates.io/crates/libcrux) - Formally verified code
 * [RustCrypto/KEMs](https://github.com/RustCrypto/KEMs) - ML-KEM, FrodoKem
 * [RustCrypto/signatures](https://github.com/RustCrypto/signatures) - ML-DSA, SLH-DSA, LMS
