@@ -385,6 +385,7 @@ Go:
 JavaScript:
 
 * [paulmillr/noble-post-quantum](https://github.com/paulmillr/noble-post-quantum) - ML-KEM, ML-DSA, SLH-DSA, Falcon, and hybrids
+* [Presencis-com/halo-verify](https://github.com/Presencis-com/halo-verify) - Offline 128 KB WebAssembly Ed25519 + FIPS 204 ML-DSA-65 dual-signature receipt and evidence verifier
 
 
 .NET:
@@ -461,4 +462,5 @@ Ethereum:
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [PQ-SORT: Post-Quantum Signatures On-Ramp Tests](https://pqsort.tii.ae/)
+* [Presencis PQC Countdown X-Ray](https://github.com/Presencis-com/pqc-countdown-xray) - Interactive Mosca migration timeline and CycloneDX 1.6 CBOM builder
 * [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org)
