@@ -356,6 +356,7 @@ Tencent:
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
 * [Rosenpass](https://github.com/rosenpass/rosenpass) - Post-quantum-secure VPN key exchange for WireGuard
+* [RS-Key](https://github.com/RS-Key/RS-Key) - Open-source FIDO2 security key firmware in Rust with ML-DSA and experimental composite signatures
 
 
 ### General-purpose libraries with PQC support
