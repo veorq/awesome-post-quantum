@@ -353,6 +353,8 @@ Tencent:
 
 ## PQC software
 
+* [paste-quantum](https://github.com/xmpuspus/paste-quantum) - Checks Minisign 2 (SLH-DSA) signatures in shell installers
+* [peek-quantum](https://github.com/xmpuspus/peek-quantum) - Checks whether TLS clients offer post-quantum key exchange and shows which group the server selects
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
 * [Rosenpass](https://github.com/rosenpass/rosenpass) - Post-quantum-secure VPN key exchange for WireGuard
