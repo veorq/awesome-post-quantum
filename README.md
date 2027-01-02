@@ -418,7 +418,7 @@ Zig:
 
 ## Blockchains
 
-Post-quantum migration plans, proposals, and specifications for Bitcoin and Ethereum.
+Post-quantum migration plans, proposals, and specifications for Bitcoin, Ethereum, and Stellar.
 
 Bitcoin:
 
@@ -437,6 +437,10 @@ Ethereum:
 * [Lean Consensus R&D Progress](https://leanroadmap.org/)
 * [Post-quantum cryptography on Ethereum](https://ethereum.org/roadmap/future-proofing/quantum-resistance/)
 * [pq.ethereum.org](https://pq.ethereum.org/)
+
+Stellar:
+
+* [CAP-0087: Host functions for ML-DSA signature verification](https://github.com/stellar/stellar-protocol/blob/master/core/cap-0087.md) ([discussion](https://github.com/orgs/stellar/discussions/1915), [Soroban kill-switch reference](https://github.com/R7lab/flint-stellar-orbit))
 
 
 ## Research surveys
