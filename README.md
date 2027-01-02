@@ -381,6 +381,7 @@ C:
 Go:
 
 * [Go crypto/mlkem](https://pkg.go.dev/crypto/mlkem) - Official Go implementation of Kyber/ML-KEM
+* [klariiq-pqc](https://github.com/cdbp-manager/klariiq-pqc) - Zero-dependency pure-Go hybrid PQC library (X25519 + NIST FIPS 203 ML-KEM-1024 and Korean KpqC SMAUG-T/NTRU+, KAT-verified)
 
 JavaScript:
 
@@ -456,6 +457,7 @@ Ethereum:
 * [[PQ]probe](https://pqprobe.com/app)
 * [Awesome PQC Resources](https://github.com/bro256/Awesome-PQC-Resources)
 * [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software)
+* [KLARiiQ Probe](https://github.com/cdbp-manager/klariiq-probe) - Zero-dependency Go CLI/UI for TLS 1.3 PQC probing (X25519MLKEM768, SecP256r1MLKEM768, SecP384r1MLKEM1024, draft Kyber768), Go AST scanning, and CycloneDX 1.6 CBOM export
 * [PQC Crypto Registry](https://registry.projecteleven.com/) - By Project Eleven
 * [PQCrypto Usage & Deployment](https://ianix.com/pqcrypto/pqcrypto-deployment.html)
 * [PQC Forum](https://groups.google.com/a/list.nist.gov/g/pqc-forum) - NIST's discussion list
