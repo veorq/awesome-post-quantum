@@ -356,6 +356,7 @@ Tencent:
 * [SUPERCOP](https://bench.cr.yp.to/results-kem.html) - Benchmarks for cryptographic software
 * [PQConnect](https://www.pqconnect.net/) - Network-layer PQ-protected tunneling
 * [Rosenpass](https://github.com/rosenpass/rosenpass) - Post-quantum-secure VPN key exchange for WireGuard
+* [VPQN](https://github.com/augmentation-ai/VPQN) & [AugNet](https://github.com/augmentation-ai/augnet) - Self-hosted post-quantum WireGuard private device mesh and 3-hop X25519 + ML-KEM-768 onion overlay (testnet-only, pre-external-audit)
 
 
 ### General-purpose libraries with PQC support
